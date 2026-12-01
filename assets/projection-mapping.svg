@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081421"/>
+      <stop offset=".55" stop-color="#152337"/>
+      <stop offset="1" stop-color="#34244b"/>
+    </linearGradient>
+    <linearGradient id="projection" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#40d9d0"/>
+      <stop offset=".48" stop-color="#6787ff"/>
+      <stop offset="1" stop-color="#d653d7"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fffea" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#bc58ff" stop-opacity=".08"/>
+    </linearGradient>
+    <pattern id="windows" width="72" height="66" patternUnits="userSpaceOnUse">
+      <rect x="14" y="12" width="24" height="32" fill="#c7fcff" opacity=".8"/>
+      <rect x="48" y="12" width="13" height="32" fill="#e0aaff" opacity=".62"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <circle cx="940" cy="106" r="118" fill="#8396ff" opacity=".12"/>
+  <path d="M0 425 126 365l98 45 131-115 116 71 106-114 119 92 111-115 143 96 107-73 143 83v340H0Z" fill="#0a111a" opacity=".8"/>
+  <path d="M0 518h1200v157H0z" fill="#080d12"/>
+  <path d="M258 220h684v368H258z" fill="#111922" stroke="#71839a" stroke-opacity=".46" stroke-width="4"/>
+  <path d="M283 247h634v306H283z" fill="url(#projection)" opacity=".72"/>
+  <path d="m283 247 184 69 151-50 299 84v203H283z" fill="url(#glow)" opacity=".9"/>
+  <path d="M283 247h634v306H283z" fill="url(#windows)" opacity=".64"/>
+  <path d="M258 355h684M258 463h684M430 220v368m171-368v368m171-368v368" stroke="#d8efff" stroke-opacity=".43" stroke-width="5"/>
+  <path d="M216 588h768" stroke="#a9bed3" stroke-opacity=".42" stroke-width="3"/>
+  <path d="M94 589h1012" stroke="#75e8ed" stroke-opacity=".32" stroke-width="2"/>
+  <g fill="#e9f4ff" opacity=".8">
+    <circle cx="125" cy="125" r="2"/><circle cx="184" cy="81" r="2"/>
+    <circle cx="1035" cy="177" r="2"/><circle cx="1096" cy="103" r="2"/>
+    <circle cx="101" cy="272" r="1.5"/><circle cx="1114" cy="301" r="1.5"/>
+  </g>
+  <path d="M70 589v-54h35v54m987 0v-72h28v72" fill="#101821"/>
+</svg>
